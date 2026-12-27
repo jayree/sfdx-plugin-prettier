@@ -102,6 +102,46 @@ index 44147cc..1c17e3f 100644
 +    "skipLibCheck": true
 +  }
  }
+diff --git a/node_modules/@salesforce/dev-scripts/utils/husky-init.js b/node_modules/@salesforce/dev-scripts/utils/husky-init.js
+index 7373037..4047904 100644
+--- a/node_modules/@salesforce/dev-scripts/utils/husky-init.js
++++ b/node_modules/@salesforce/dev-scripts/utils/husky-init.js
+@@ -21,7 +21,8 @@ const packagePath = require('../utils/package-path');
+ const shell = require('./shelljs');
+ 
+ // This should be in each package's `prepare` script but we already use it to run `sf-install`.
+-shell.exec('yarn husky install');
++// `husky install` is deprecated in Husky 9; the command without arguments installs hooks.
++shell.exec('yarn husky');
+ 
+ function initializeHusky() {
+   try {
+@@ -30,14 +31,21 @@ function initializeHusky() {
+       .filter((hook) => hook !== '_');
+ 
+     if (localGitHooks.length === 0) {
+-      shell.exec("yarn husky add .husky/commit-msg 'yarn commitlint --edit'");
+-      shell.exec("yarn husky add .husky/pre-commit 'yarn lint && yarn pretty-quick --staged'");
+-      shell.exec("yarn husky add .husky/pre-push 'yarn build && yarn run test:only -- --forbid-only'");
++      const defaultHooks = {
++        'commit-msg': 'commitlint --edit "$1"\n',
++        'pre-commit': 'yarn lint && yarn pretty-quick --staged\n',
++        'pre-push': 'yarn build && yarn run test:only -- --forbid-only\n',
++      };
++      for (const [name, contents] of Object.entries(defaultHooks)) {
++        const hookPath = path.join(packagePath, '.husky', name);
++        fs.writeFileSync(hookPath, contents, { mode: 0o755 });
++        fs.chmodSync(hookPath, 0o755);
++      }
+     }
+   } catch (err) {
+     if (err.code === 'ENOENT') {
+       const errorHeader = chalk.red('ERROR: ');
+-      const errorMsg = ".husky folder wasn't found, try running `yarn husky install` to finish the install";
++      const errorMsg = ".husky folder wasn't found, try running `yarn husky` to finish the install";
+ 
+       console.error(chalk.bold(`\n${errorHeader}${errorMsg}\n`));
+       process.exit(1);
 diff --git a/node_modules/@salesforce/dev-scripts/utils/package-json.js b/node_modules/@salesforce/dev-scripts/utils/package-json.js
 index 0462630..5948b87 100644
 --- a/node_modules/@salesforce/dev-scripts/utils/package-json.js
@@ -188,7 +228,7 @@ index 56b5f4b..4843de8 100644
    return config;
  };
 diff --git a/node_modules/@salesforce/dev-scripts/utils/standardize-files.js b/node_modules/@salesforce/dev-scripts/utils/standardize-files.js
-index 93b51b9..6192e54 100644
+index 6d287d1..a841727 100644
 --- a/node_modules/@salesforce/dev-scripts/utils/standardize-files.js
 +++ b/node_modules/@salesforce/dev-scripts/utils/standardize-files.js
 @@ -28,6 +28,9 @@ const FILE_NAME_LICENSE = 'LICENSE.txt';
@@ -239,7 +279,7 @@ index 93b51b9..6192e54 100644
    }
  
 diff --git a/node_modules/@salesforce/dev-scripts/utils/standardize-pjson.js b/node_modules/@salesforce/dev-scripts/utils/standardize-pjson.js
-index 20f3b79..782b4a2 100644
+index ea9f9ec..7ce1a9f 100644
 --- a/node_modules/@salesforce/dev-scripts/utils/standardize-pjson.js
 +++ b/node_modules/@salesforce/dev-scripts/utils/standardize-pjson.js
 @@ -60,27 +60,34 @@ module.exports = (packageRoot = require('./package-path')) => {
