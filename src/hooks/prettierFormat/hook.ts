@@ -131,7 +131,9 @@ export const prettierFormat: HookFunction = async function (options: HookOptions
   const ignorePath = join(projectPath, '.prettierignore');
 
   bar.start(files.length, 0);
-  for await (const [i, filepath] of files.entries()) {
+  // files are formatted one after another on purpose, the progress bar follows the current file
+  /* eslint-disable no-await-in-loop */
+  for (const [i, filepath] of files.entries()) {
     bar.update(i + 1);
     try {
       if (await fs.pathExists(filepath)) {
@@ -156,11 +158,16 @@ export const prettierFormat: HookFunction = async function (options: HookOptions
         }
       }
     } catch (error) {
-      // eslint-disable-next-line @typescript-eslint/restrict-template-expressions
       const message = `${filepath}: ${(error as Error).message}`;
-      // eslint-disable-next-line no-console, no-unused-expressions
-      isOutputEnabled ? console.log(`\n${message}`) : console.error(`prettier - ${message}`);
+      if (isOutputEnabled) {
+        // eslint-disable-next-line no-console
+        console.log(`\n${message}`);
+      } else {
+        // eslint-disable-next-line no-console
+        console.error(`prettier - ${message}`);
+      }
     }
   }
+  /* eslint-enable no-await-in-loop */
   bar.stop();
 };
