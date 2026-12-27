@@ -1519,25 +1519,25 @@
     "@pnpm/network.ca-file" "^1.0.1"
     config-chain "^1.1.11"
 
-"@prettier-apex/apex-ast-serializer-darwin-arm64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-arm64/-/apex-ast-serializer-darwin-arm64-2.3.0.tgz#32b8a14adca3d8f926a8683cf127841706804e05"
-  integrity sha512-o2V3yYUHAj6v+xXYCgLzvvqKNrpV3VO4ZHdbLNkZm+ilSfa8CLu5HDB4+YMZVLgED0YLAHCNYdo6l1UaLS1WhQ==
+"@prettier-apex/apex-ast-serializer-darwin-arm64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-arm64/-/apex-ast-serializer-darwin-arm64-3.0.0.tgz#c1bf169190b7757a5c78abbee0f041b94ec1350a"
+  integrity sha512-Krx8UCRiKWU/EjzPKKFszhvNor0+Zfn7PjoXbxTBC8oSC+f7KloUXnjSyPI+wxOysbQceRK7V3kV+98EO41LEA==
 
-"@prettier-apex/apex-ast-serializer-darwin-x64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-x64/-/apex-ast-serializer-darwin-x64-2.3.0.tgz#07f13e97c69cc160d123acf69d483f23b0974c5e"
-  integrity sha512-5RlADJkonU7ldQvdi2RfYP4RmxuXs5PzoSRFjbCnVfyIWExF7pM5eEHoGGpTOFmxmDivI4AjsK5m9WSCwrFBBA==
+"@prettier-apex/apex-ast-serializer-darwin-x64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-darwin-x64/-/apex-ast-serializer-darwin-x64-3.0.0.tgz#4e51641f218ef740c66906155432b0db2968c0fc"
+  integrity sha512-8qkYgI04agW+5DaUfYdNms7DHJCzk1dqV+zPya5yQHHhZFqL3B48W9nwBxQFwj7G7IN7Y4atkpEx5cdFxLAbrQ==
 
-"@prettier-apex/apex-ast-serializer-linux-x64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-linux-x64/-/apex-ast-serializer-linux-x64-2.3.0.tgz#611de104b0756a69f42f677b100288ad744ceda9"
-  integrity sha512-NXqzeg/Rb1jaduI7sMfez/I5rl+2vZNWTcQSpgkt7artQ/jah41etAolMe7FYof3j8R0s1pwzY7zkLmLdYVBkw==
+"@prettier-apex/apex-ast-serializer-linux-x64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-linux-x64/-/apex-ast-serializer-linux-x64-3.0.0.tgz#a73a94fa23d235ca7faacc2e84f1b48cac960376"
+  integrity sha512-I+w8nhpYUsyB9w4Dgspw3D3yaFn9Jh6/bpXUR+kVZ3NMxgP0bFjPfnYyfBfN0u5Iz5h1KFz4Cz4qw+QFnL685w==
 
-"@prettier-apex/apex-ast-serializer-win32-x64@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-win32-x64/-/apex-ast-serializer-win32-x64-2.3.0.tgz#0a6e9a0ee1ec6a16bd043fa75141ea52c458410a"
-  integrity sha512-4wXOWPNQuM0FVpVOJG5XTNm7qV0CQOmlsq7XxUPIXvYq/fJ4gMxdII8pLVBe2qQdH22SAiVSLPSFggzCZ5GwyQ==
+"@prettier-apex/apex-ast-serializer-win32-x64@3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@prettier-apex/apex-ast-serializer-win32-x64/-/apex-ast-serializer-win32-x64-3.0.0.tgz#86a1292f5f57e2b69c3f79bc3946b14974be62d7"
+  integrity sha512-rQLgIXeEYp7we1yy1V9TyuG2I3sbR2M8y/3b6TOxa5cl1TgdwrVpaglAuAlT6Z9kifhmx2a/8re/ELP/TWggVQ==
 
 "@prettier/plugin-xml@^3.4.2":
   version "3.4.2"
@@ -6621,18 +6621,18 @@ prelude-ls@^1.2.1:
   resolved "https://registry.yarnpkg.com/prelude-ls/-/prelude-ls-1.2.1.tgz#debc6489d7a6e6b0e7611888cec880337d316396"
   integrity sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==
 
-prettier-plugin-apex@^2.3.0:
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/prettier-plugin-apex/-/prettier-plugin-apex-2.3.0.tgz#9a403f32334c2b75c4ad37ff84ed7b1152a886be"
-  integrity sha512-OSDeEeoQRAsKOKDZMJkxX5rqHXsxJGK8Pt5Vwws4afKP9XjrDBhw+AIz9vWhOgTtgBM4GFQ8WAeOfDcygNsQPQ==
+prettier-plugin-apex@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/prettier-plugin-apex/-/prettier-plugin-apex-3.0.0.tgz#28121349fca4a8f772192758e9fb21a4d47f9f8e"
+  integrity sha512-LMxcfboMQFrCasjAtW6JGtlFpNswUeGlLug0yr8BrG+s6xUnYsY9EGblZEcOZeGqJ7KiIvj66Dh0suGEzSnuPQ==
   dependencies:
     jest-docblock "^30.0.0"
     wait-on "^9.0.0"
   optionalDependencies:
-    "@prettier-apex/apex-ast-serializer-darwin-arm64" "2.3.0"
-    "@prettier-apex/apex-ast-serializer-darwin-x64" "2.3.0"
-    "@prettier-apex/apex-ast-serializer-linux-x64" "2.3.0"
-    "@prettier-apex/apex-ast-serializer-win32-x64" "2.3.0"
+    "@prettier-apex/apex-ast-serializer-darwin-arm64" "3.0.0"
+    "@prettier-apex/apex-ast-serializer-darwin-x64" "3.0.0"
+    "@prettier-apex/apex-ast-serializer-linux-x64" "3.0.0"
+    "@prettier-apex/apex-ast-serializer-win32-x64" "3.0.0"
 
 prettier@^2.8.8:
   version "2.8.8"
