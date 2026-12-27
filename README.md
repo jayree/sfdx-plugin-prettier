@@ -23,7 +23,7 @@ $ npm install -g @jayree/sfdx-plugin-prettier
 $ sfdx COMMAND
 running command...
 $ sfdx (--version)
-@jayree/sfdx-plugin-prettier/1.3.199 linux-x64 node-v24.24.0
+@jayree/sfdx-plugin-prettier/1.3.200 linux-x64 node-v24.24.0
 $ sfdx --help [COMMAND]
 USAGE
   $ sfdx COMMAND

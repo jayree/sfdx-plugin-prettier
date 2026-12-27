@@ -1,3 +1,10 @@
+## [1.3.200](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.199...1.3.200) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump prettier from 3.9.10 to 3.10.3 ([#1779](https://github.com/jayree/sfdx-plugin-prettier/issues/1779)) ([8c0ca0b](https://github.com/jayree/sfdx-plugin-prettier/commit/8c0ca0b4eeb2169dbbab5cd0892a92fe1d3149b0))
+
 ## [1.3.199](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.198...1.3.199) (2026-12-27)
 
 
