@@ -1,3 +1,10 @@
+## [1.3.201](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.200...1.3.201) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump ignore from 7.0.14 to 7.0.18 ([#1769](https://github.com/jayree/sfdx-plugin-prettier/issues/1769)) ([3229f2f](https://github.com/jayree/sfdx-plugin-prettier/commit/3229f2fa0ed98ca0b3cdc6be96b7edb412a253b8))
+
 ## [1.3.200](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.199...1.3.200) (2026-12-27)
 
 
