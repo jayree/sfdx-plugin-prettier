@@ -1,3 +1,10 @@
+## [1.3.199](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.198...1.3.199) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/kit from 4.0.8 to 4.0.12 ([#1777](https://github.com/jayree/sfdx-plugin-prettier/issues/1777)) ([694f97a](https://github.com/jayree/sfdx-plugin-prettier/commit/694f97aaad7f62be609711e5de13b71ae2ebe7ad))
+
 ## [1.3.198](https://github.com/jayree/sfdx-plugin-prettier/compare/v1.3.197...1.3.198) (2026-12-27)
 
 
