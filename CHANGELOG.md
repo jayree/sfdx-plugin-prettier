@@ -1,3 +1,10 @@
+## [1.3.198](https://github.com/jayree/sfdx-plugin-prettier/compare/v1.3.197...1.3.198) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump github/codeql-action from 4.39.1 to 4.39.7 ([#1781](https://github.com/jayree/sfdx-plugin-prettier/issues/1781)) ([b0ece2e](https://github.com/jayree/sfdx-plugin-prettier/commit/b0ece2ea5ea323d18a5f2a4b4b9075dd714ddc5f))
+
 ## [1.3.197](https://github.com/jayree/sfdx-plugin-prettier/compare/v1.3.196...v1.3.197) (2026-10-30)
 
 
