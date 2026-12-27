@@ -4,7 +4,7 @@ A Salesforce CLI plugin containing a hook that uses prettier to format Salesforc
 
 [![sfdx](https://img.shields.io/badge/cli-sfdx-brightgreen.svg)](https://developer.salesforce.com/tools/sfdxcli)
 [![Version](https://img.shields.io/npm/v/@jayree/sfdx-plugin-prettier.svg)](https://npmjs.org/package/@jayree/sfdx-plugin-prettier)
-[![test-and-release](https://github.com/jayree/sfdx-plugin-prettier/actions/workflows/release.yml/badge.svg)](https://github.com/jayree/sfdx-plugin-prettier/actions/workflows/release.yml)
+[![tests](https://github.com/jayree/sfdx-plugin-prettier/actions/workflows/test.yml/badge.svg)](https://github.com/jayree/sfdx-plugin-prettier/actions/workflows/test.yml)
 [![Downloads/week](https://img.shields.io/npm/dw/@jayree/sfdx-plugin-prettier.svg)](https://npmjs.org/package/@jayree/sfdx-plugin-prettier)
 [![License](https://img.shields.io/npm/l/@jayree/sfdx-plugin-prettier.svg)](https://github.com/jayree-plugins/sfdx-plugin-prettier/blob/main/package.json)
 
