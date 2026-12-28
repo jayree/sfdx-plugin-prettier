@@ -18,7 +18,7 @@
     "fs-extra": "^11.4.0",
     "ignore": "^7.0.18",
     "prettier": "^3.10.3",
-    "prettier-plugin-apex": "^2.3.0",
+    "prettier-plugin-apex": "^3.0.0",
     "tslib": "^2.9.1"
   },
   "devDependencies": {
