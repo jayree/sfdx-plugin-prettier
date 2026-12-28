@@ -1,3 +1,19 @@
+## [3.0.0](https://github.com/jayree/sfdx-plugin-prettier/compare/2.0.0...3.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* Apex code is formatted differently, for example empty bodies are printed as {} and long assignments break after the equals sign. See the changelog of prettier-plugin-apex 3.0.0.
+
+### Features
+
+* update prettier-plugin-apex to version 3 ([#1791](https://github.com/jayree/sfdx-plugin-prettier/issues/1791)) ([67b143c](https://github.com/jayree/sfdx-plugin-prettier/commit/67b143ca0bdc6feb0793018636f3b9b9022d8eed))
+
+
+### Bug Fixes
+
+* **deps:** bump tslib from 2.8.1 to 2.9.1 ([#1742](https://github.com/jayree/sfdx-plugin-prettier/issues/1742)) ([8692995](https://github.com/jayree/sfdx-plugin-prettier/commit/8692995314aac8ac5b39113567d0c03a764e270c))
+
 ## [2.0.0](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.205...2.0.0) (2026-12-28)
 
 
