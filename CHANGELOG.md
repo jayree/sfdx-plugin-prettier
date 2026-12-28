@@ -1,3 +1,10 @@
+## [1.3.205](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.204...1.3.205) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @jayree/changelog from 1.2.48 to 1.2.54 ([#1788](https://github.com/jayree/sfdx-plugin-prettier/issues/1788)) ([c5a386f](https://github.com/jayree/sfdx-plugin-prettier/commit/c5a386fb397e7853acff2ca5c082e023da20e49f))
+
 ## [1.3.204](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.203...1.3.204) (2026-12-28)
 
 
