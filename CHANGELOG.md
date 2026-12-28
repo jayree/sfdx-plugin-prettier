@@ -1,3 +1,10 @@
+## [1.3.203](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.202...1.3.203) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/source-deploy-retrieve ([#1771](https://github.com/jayree/sfdx-plugin-prettier/issues/1771)) ([67c596a](https://github.com/jayree/sfdx-plugin-prettier/commit/67c596aea2780a9453af05950dedad46dcd5e709))
+
 ## [1.3.202](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.201...1.3.202) (2026-12-27)
 
 
