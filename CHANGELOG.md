@@ -1,3 +1,16 @@
+## [2.0.0](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.205...2.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* raises minimum Node.js to >=22.0.0
+
+Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>
+
+### Features
+
+* require Node.js >=22.0.0 ([#1793](https://github.com/jayree/sfdx-plugin-prettier/issues/1793)) ([eaafb80](https://github.com/jayree/sfdx-plugin-prettier/commit/eaafb801396582709a8c7b64f4a1d1cb41e51c3d))
+
 ## [1.3.205](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.204...1.3.205) (2026-12-28)
 
 
