@@ -1,3 +1,10 @@
+## [1.3.204](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.203...1.3.204) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/sf-plugins-core from 13.0.8 to 13.0.15 ([#1774](https://github.com/jayree/sfdx-plugin-prettier/issues/1774)) ([baafd50](https://github.com/jayree/sfdx-plugin-prettier/commit/baafd50e3e247ff2f1b805ebc86b124224534d71))
+
 ## [1.3.203](https://github.com/jayree/sfdx-plugin-prettier/compare/1.3.202...1.3.203) (2026-12-28)
 
 
